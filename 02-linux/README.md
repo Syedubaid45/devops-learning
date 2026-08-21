@@ -134,6 +134,134 @@ find /etc -name "*.conf"
 
 I also practiced combining commands with pipes to filter search results.
 
+### Users, Groups and Permissions
+
+Learned how Linux manages users, groups and file permissions.
+
+#### Users
+
+Practiced:
+
+- `whoami` - Display the current user
+- `id` - Display user and group information
+- `useradd` - Create users
+- `passwd` - Set or change passwords
+- `su` - Switch users
+- `sudo` - Execute commands with administrative privileges
+
+#### Groups
+
+Practiced:
+
+- `groupadd` - Create groups
+- `usermod` - Modify user account properties
+- `groups` - Display group membership
+- `gpasswd` - Manage group membership
+
+#### Permissions
+
+Learned the Linux permission model:
+
+```text
+Owner | Group | Others
+```
+
+and:
+
+```text
+Read | Write | Execute
+```
+
+Practiced checking and changing permissions using:
+
+```bash
+ls -l
+chmod
+```
+
+Also practiced changing ownership using:
+
+```bash
+chown
+chgrp
+```
+
+### Sudo
+
+Learned how to give users administrative privileges and use `sudo` to execute commands with elevated permissions.
+
+Practiced managing sudo access through administrative groups and switching between normal and privileged users.
+
+### Package Management
+
+Learned the difference between package management on Ubuntu and CentOS/RHEL systems.
+
+#### Ubuntu / Debian
+
+- `apt`
+- `dpkg`
+
+#### CentOS / RHEL
+
+- `dnf`
+- `rpm`
+
+Practiced common package management operations such as searching, installing, removing and updating packages.
+
+### Services
+
+Learned how to manage Linux services using:
+
+```bash
+systemctl
+```
+
+Practiced:
+
+- Checking service status
+- Starting services
+- Stopping services
+- Restarting services
+- Enabling services
+- Disabling services
+
+### Processes
+
+Learned how Linux manages running processes.
+
+Practiced:
+
+- Viewing running processes
+- Finding processes
+- Understanding process IDs
+- Monitoring processes
+- Managing processes
+
+### Archiving and Compression
+
+Learned how to archive and compress files and directories.
+
+Practiced:
+
+- `tar`
+- `gzip`
+- `gunzip`
+- `zip`
+- `unzip`
+
+### Ubuntu vs CentOS
+
+Learned that some commands differ between Linux distributions, especially package management.
+
+| Task | Ubuntu / Debian | CentOS / RHEL |
+|---|---|---|
+| Package management | `apt` | `dnf` |
+| Package format | `.deb` | `.rpm` |
+| Package tool | `dpkg` | `rpm` |
+| Service management | `systemctl` | `systemctl` |
+
+Many core Linux commands remain common across both distributions, including `ls`, `cd`, `cp`, `mv`, `grep`, `find`, `tar` and `systemctl`.
+
 ## Hands-on Practice
 
 All of these topics were practiced inside Linux virtual machines created using Vagrant.
